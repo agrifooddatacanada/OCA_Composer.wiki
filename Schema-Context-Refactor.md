@@ -1,5 +1,7 @@
 # Schema Context Refactor
 
+This is internal developer documentation for transitioning from development in a single schema compatible branch to the new multischema compatible branch. The first half shows the before and after of handling schema data. The second half maps each application feature to its schema context dependencies, showing what data and operations were affected by the refactor.
+
 ## What Changed?
 
 ### Before (Old Context)
